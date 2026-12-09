@@ -1,6 +1,6 @@
-FROM ghcr.io/astral-sh/uv:0.11.8@sha256:3b7b60a81d3c57ef471703e5c83fd4aaa33abcd403596fb22ab07db85ae91347 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af AS uv
 
-FROM spark:4.1.3-python3@sha256:23b155b98033eae36e503b11f613e2091caf30722a599521965925dc2756460a
+FROM spark:4.1.4-python3@sha256:c6e54e1cbb929e9373c1420d2de9c0f62de778b0f3539cac4dc1e602e087b8ea
 
 COPY --from=uv /uv /usr/local/bin/uv
 
